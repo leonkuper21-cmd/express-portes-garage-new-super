@@ -1,0 +1,770 @@
+{
+  "manufacturer": "Upwardor",
+  "residential": {
+    "kanata": "https://upwardor.com/kanata-collection/",
+    "craft": "https://upwardor.com/craft-series/",
+    "executive": "https://upwardor.com/kanata-executive-line/",
+    "al": "https://upwardor.com/al-976-residential/"
+  },
+  "brochure": "https://upwardor.com/wp-content/uploads/2026/05/residential_brochure_Winter2026-web.pdf",
+  "photos": {
+    "sheridan": "https://upwardor.com/wp-content/uploads/2020/09/Kanata-Sheridan-White-scaled.jpg",
+    "sheridan-xl": "https://upwardor.com/wp-content/uploads/2020/09/Kanata-Sheridan-XL-White-1-scaled.jpg",
+    "bronte": "https://upwardor.com/wp-content/uploads/2020/09/Kanata-Bronte-Creek-Sandtone-2.jpg",
+    "bronte-xl": "https://upwardor.com/wp-content/uploads/2020/09/Kanata-Bronte-Creek-XL-Sandtone.jpeg",
+    "trafalgar": "https://upwardor.com/wp-content/uploads/2020/09/Kanata-Trafalgar-Black-3.jpg",
+    "kanata-flush": "https://upwardor.com/wp-content/uploads/2020/09/Kanata-Flush-Black-1.jpg",
+    "craft-flush": "https://upwardor.com/wp-content/uploads/2020/09/CRAFT-DOOR-Flush-Black-With-Large-Windows.jpg",
+    "denison": "https://upwardor.com/wp-content/uploads/2020/09/Craft-Dennison-White.jpg",
+    "muskoka": "https://upwardor.com/wp-content/uploads/2024/06/Muskoka-White.jpg",
+    "hero": "https://upwardor.com/wp-content/uploads/2025/11/french-oak-render-copy.jpg"
+  },
+  "models": [
+    {
+      "slug": "sheridan-xl",
+      "family": "kanata",
+      "name": "Sheridan XL",
+      "en": "Long raised panels",
+      "fr": "Panneaux longs surélevés",
+      "photo": "doors/upwardor/sheridan-xl-photo.webp",
+      "diagram": "doors/upwardor/sheridan-xl-diagram.webp",
+      "photo_source": "https://upwardor.com/wp-content/uploads/2020/09/Kanata-Sheridan-XL-White-1-scaled.jpg",
+      "diagram_source": "https://upwardor.com/wp-content/uploads/2024/05/panel-designs_Kanata-2.png",
+      "crop": [
+        43,
+        467,
+        365,
+        749
+      ]
+    },
+    {
+      "slug": "sheridan",
+      "family": "kanata",
+      "name": "Sheridan",
+      "en": "Short raised panels",
+      "fr": "Panneaux courts surélevés",
+      "photo": "doors/upwardor/sheridan-photo.webp",
+      "diagram": "doors/upwardor/sheridan-diagram.webp",
+      "photo_source": "https://upwardor.com/wp-content/uploads/2020/09/Kanata-Sheridan-White-scaled.jpg",
+      "diagram_source": "https://upwardor.com/wp-content/uploads/2024/05/panel-designs_Kanata-2.png",
+      "crop": [
+        43,
+        61,
+        365,
+        343
+      ]
+    },
+    {
+      "slug": "kanata-flush",
+      "family": "kanata",
+      "name": "Flush",
+      "en": "Smooth horizontal sections",
+      "fr": "Sections horizontales lisses",
+      "photo": "doors/upwardor/kanata-flush-photo.webp",
+      "diagram": "doors/upwardor/kanata-flush-diagram.webp",
+      "photo_source": "https://upwardor.com/wp-content/uploads/2020/09/Kanata-Flush-Black-1.jpg",
+      "diagram_source": "https://upwardor.com/wp-content/uploads/2024/05/panel-designs_Kanata-2.png",
+      "crop": [
+        748,
+        467,
+        1070,
+        749
+      ]
+    },
+    {
+      "slug": "bronte",
+      "family": "kanata",
+      "name": "Bronte Creek",
+      "en": "Short carriage-house panels",
+      "fr": "Panneaux champêtres courts",
+      "photo": "doors/upwardor/bronte-photo.webp",
+      "diagram": "doors/upwardor/bronte-diagram.webp",
+      "photo_source": "https://upwardor.com/wp-content/uploads/2020/09/Kanata-Bronte-Creek-Sandtone-2.jpg",
+      "diagram_source": "https://upwardor.com/wp-content/uploads/2024/05/panel-designs_Kanata-2.png",
+      "crop": [
+        395,
+        61,
+        717,
+        343
+      ]
+    },
+    {
+      "slug": "bronte-xl",
+      "family": "kanata",
+      "name": "Bronte Creek XL",
+      "en": "Long carriage-house panels",
+      "fr": "Panneaux champêtres longs",
+      "photo": "doors/upwardor/bronte-xl-photo.webp",
+      "diagram": "doors/upwardor/bronte-xl-diagram.webp",
+      "photo_source": "https://upwardor.com/wp-content/uploads/2020/09/Kanata-Bronte-Creek-XL-Sandtone.jpeg",
+      "diagram_source": "https://upwardor.com/wp-content/uploads/2024/05/panel-designs_Kanata-2.png",
+      "crop": [
+        395,
+        467,
+        717,
+        749
+      ]
+    },
+    {
+      "slug": "trafalgar",
+      "family": "kanata",
+      "name": "Trafalgar",
+      "en": "Ribbed panels",
+      "fr": "Panneaux rainurés",
+      "photo": "doors/upwardor/trafalgar-photo.webp",
+      "diagram": "doors/upwardor/trafalgar-diagram.webp",
+      "photo_source": "https://upwardor.com/wp-content/uploads/2020/09/Kanata-Trafalgar-Black-3.jpg",
+      "diagram_source": "https://upwardor.com/wp-content/uploads/2024/05/panel-designs_Kanata-2.png",
+      "crop": [
+        747,
+        61,
+        1069,
+        343
+      ]
+    },
+    {
+      "slug": "denison",
+      "family": "craft",
+      "name": "Denison",
+      "en": "Vertical decorative panels",
+      "fr": "Panneaux décoratifs verticaux",
+      "photo": "doors/upwardor/denison-photo.webp",
+      "diagram": "doors/upwardor/denison-diagram.webp",
+      "photo_source": "https://upwardor.com/wp-content/uploads/2020/09/Craft-Dennison-White.jpg",
+      "diagram_source": "https://upwardor.com/wp-content/uploads/2026/05/Craft-Panels.png",
+      "crop": [
+        408,
+        16,
+        722,
+        290
+      ]
+    },
+    {
+      "slug": "muskoka",
+      "family": "craft",
+      "name": "Muskoka",
+      "en": "Cross-braced carriage-house design",
+      "fr": "Motifs champêtres en croix",
+      "photo": "doors/upwardor/muskoka-photo.webp",
+      "diagram": "doors/upwardor/muskoka-diagram.webp",
+      "photo_source": "https://upwardor.com/wp-content/uploads/2024/06/Muskoka-White.jpg",
+      "diagram_source": "https://upwardor.com/wp-content/uploads/2026/05/Craft-Panels.png",
+      "crop": [
+        39,
+        15,
+        351,
+        289
+      ]
+    },
+    {
+      "slug": "craft-flush",
+      "family": "craft",
+      "name": "Flush",
+      "en": "Tall smooth sections",
+      "fr": "Sections lisses de grande hauteur",
+      "photo": "doors/upwardor/craft-flush-photo.webp",
+      "diagram": "doors/upwardor/craft-flush-diagram.webp",
+      "photo_source": "https://upwardor.com/wp-content/uploads/2020/09/CRAFT-DOOR-Flush-Black-With-Large-Windows.jpg",
+      "diagram_source": "https://upwardor.com/wp-content/uploads/2026/05/Craft-Panels.png",
+      "crop": [
+        760,
+        16,
+        1076,
+        294
+      ]
+    }
+  ],
+  "executive_designs": [
+    {
+      "name": "F01",
+      "diagram": "doors/upwardor/exec-f01.webp",
+      "crop": [
+        12,
+        13,
+        140,
+        115
+      ]
+    },
+    {
+      "name": "F01A",
+      "diagram": "doors/upwardor/exec-f01a.webp",
+      "crop": [
+        164,
+        13,
+        292,
+        115
+      ]
+    },
+    {
+      "name": "T01",
+      "diagram": "doors/upwardor/exec-t01.webp",
+      "crop": [
+        316,
+        13,
+        444,
+        115
+      ]
+    },
+    {
+      "name": "T01A",
+      "diagram": "doors/upwardor/exec-t01a.webp",
+      "crop": [
+        468,
+        13,
+        596,
+        115
+      ]
+    },
+    {
+      "name": "F02",
+      "diagram": "doors/upwardor/exec-f02.webp",
+      "crop": [
+        12,
+        135,
+        140,
+        237
+      ]
+    },
+    {
+      "name": "F02A",
+      "diagram": "doors/upwardor/exec-f02a.webp",
+      "crop": [
+        164,
+        135,
+        292,
+        237
+      ]
+    },
+    {
+      "name": "T02",
+      "diagram": "doors/upwardor/exec-t02.webp",
+      "crop": [
+        316,
+        135,
+        444,
+        237
+      ]
+    },
+    {
+      "name": "T02A",
+      "diagram": "doors/upwardor/exec-t02a.webp",
+      "crop": [
+        468,
+        135,
+        596,
+        237
+      ]
+    },
+    {
+      "name": "F03",
+      "diagram": "doors/upwardor/exec-f03.webp",
+      "crop": [
+        12,
+        257,
+        140,
+        359
+      ]
+    },
+    {
+      "name": "F03A",
+      "diagram": "doors/upwardor/exec-f03a.webp",
+      "crop": [
+        164,
+        257,
+        292,
+        359
+      ]
+    },
+    {
+      "name": "T03",
+      "diagram": "doors/upwardor/exec-t03.webp",
+      "crop": [
+        316,
+        257,
+        444,
+        359
+      ]
+    },
+    {
+      "name": "T03A",
+      "diagram": "doors/upwardor/exec-t03a.webp",
+      "crop": [
+        468,
+        257,
+        596,
+        359
+      ]
+    },
+    {
+      "name": "F04",
+      "diagram": "doors/upwardor/exec-f04.webp",
+      "crop": [
+        12,
+        378,
+        140,
+        480
+      ]
+    },
+    {
+      "name": "F04A",
+      "diagram": "doors/upwardor/exec-f04a.webp",
+      "crop": [
+        164,
+        378,
+        292,
+        480
+      ]
+    },
+    {
+      "name": "T04",
+      "diagram": "doors/upwardor/exec-t04.webp",
+      "crop": [
+        316,
+        378,
+        444,
+        480
+      ]
+    },
+    {
+      "name": "T04A",
+      "diagram": "doors/upwardor/exec-t04a.webp",
+      "crop": [
+        468,
+        378,
+        596,
+        480
+      ]
+    },
+    {
+      "name": "F05",
+      "diagram": "doors/upwardor/exec-f05.webp",
+      "crop": [
+        12,
+        499,
+        140,
+        601
+      ]
+    },
+    {
+      "name": "F05A",
+      "diagram": "doors/upwardor/exec-f05a.webp",
+      "crop": [
+        164,
+        499,
+        292,
+        601
+      ]
+    },
+    {
+      "name": "T05",
+      "diagram": "doors/upwardor/exec-t05.webp",
+      "crop": [
+        316,
+        499,
+        444,
+        601
+      ]
+    },
+    {
+      "name": "T05A",
+      "diagram": "doors/upwardor/exec-t05a.webp",
+      "crop": [
+        468,
+        499,
+        596,
+        601
+      ]
+    },
+    {
+      "name": "F06",
+      "diagram": "doors/upwardor/exec-f06.webp",
+      "crop": [
+        12,
+        618,
+        140,
+        720
+      ]
+    },
+    {
+      "name": "F06A",
+      "diagram": "doors/upwardor/exec-f06a.webp",
+      "crop": [
+        164,
+        618,
+        292,
+        720
+      ]
+    },
+    {
+      "name": "T06",
+      "diagram": "doors/upwardor/exec-t06.webp",
+      "crop": [
+        316,
+        618,
+        444,
+        720
+      ]
+    },
+    {
+      "name": "T06A",
+      "diagram": "doors/upwardor/exec-t06a.webp",
+      "crop": [
+        468,
+        618,
+        596,
+        720
+      ]
+    }
+  ],
+  "executive_photo": "https://upwardor.com/wp-content/uploads/2026/05/residential_brochure_Winter2026-web.pdf#page=10",
+  "al_photo": "https://upwardor.com/wp-content/uploads/2026/05/residential_brochure_Winter2026-web.pdf#page=9",
+  "palettes": {
+    "kanata": [
+      {
+        "name": "Bright White",
+        "fr": "Blanc éclatant",
+        "img": "doors/upwardor/kanata-bright-white.webp",
+        "hex": "#ffffff",
+        "sheet": "https://upwardor.com/wp-content/uploads/2025/05/New-Colours-2025-1.png",
+        "crop": [
+          42,
+          85,
+          190,
+          235
+        ]
+      },
+      {
+        "name": "Black",
+        "fr": "Noir",
+        "img": "doors/upwardor/kanata-black.webp",
+        "hex": "#050708",
+        "sheet": "https://upwardor.com/wp-content/uploads/2025/05/New-Colours-2025-1.png",
+        "crop": [
+          262,
+          85,
+          410,
+          235
+        ]
+      },
+      {
+        "name": "New Almond",
+        "fr": "Nouvelle amande",
+        "img": "doors/upwardor/kanata-new-almond.webp",
+        "hex": "#e2dbcb",
+        "sheet": "https://upwardor.com/wp-content/uploads/2025/05/New-Colours-2025-1.png",
+        "crop": [
+          482,
+          85,
+          630,
+          235
+        ]
+      },
+      {
+        "name": "New Brown",
+        "fr": "Nouveau brun",
+        "img": "doors/upwardor/kanata-new-brown.webp",
+        "hex": "#44331e",
+        "sheet": "https://upwardor.com/wp-content/uploads/2025/05/New-Colours-2025-1.png",
+        "crop": [
+          703,
+          85,
+          851,
+          235
+        ]
+      },
+      {
+        "name": "Sandstone",
+        "fr": "Sable",
+        "img": "doors/upwardor/kanata-sandstone.webp",
+        "hex": "#b3aca2",
+        "sheet": "https://upwardor.com/wp-content/uploads/2025/05/New-Colours-2025-1.png",
+        "crop": [
+          922,
+          85,
+          1070,
+          235
+        ]
+      },
+      {
+        "name": "Iron Ore",
+        "fr": "Minerai de fer",
+        "img": "doors/upwardor/kanata-iron-ore.webp",
+        "hex": "#4e5150",
+        "sheet": "https://upwardor.com/wp-content/uploads/2025/05/New-Colours-2025-1.png",
+        "crop": [
+          1142,
+          85,
+          1290,
+          235
+        ]
+      },
+      {
+        "name": "Bronze",
+        "fr": "Bronze",
+        "img": "doors/upwardor/kanata-bronze.webp",
+        "hex": "#68605c",
+        "sheet": "https://upwardor.com/wp-content/uploads/2025/05/New-Colours-2025-1.png",
+        "crop": [
+          42,
+          351,
+          190,
+          501
+        ]
+      },
+      {
+        "name": "Steel Grey",
+        "fr": "Gris acier",
+        "img": "doors/upwardor/kanata-steel-grey.webp",
+        "hex": "#797b7b",
+        "sheet": "https://upwardor.com/wp-content/uploads/2025/05/New-Colours-2025-1.png",
+        "crop": [
+          262,
+          351,
+          410,
+          501
+        ]
+      },
+      {
+        "name": "Hazelwood",
+        "fr": "Noisetier",
+        "img": "doors/upwardor/kanata-hazelwood.webp",
+        "hex": "#746860",
+        "sheet": "https://upwardor.com/wp-content/uploads/2025/05/New-Colours-2025-1.png",
+        "crop": [
+          482,
+          351,
+          630,
+          501
+        ]
+      },
+      {
+        "name": "Walnut",
+        "fr": "Noyer",
+        "img": "doors/upwardor/kanata-walnut.webp",
+        "hex": "#693f28",
+        "sheet": "https://upwardor.com/wp-content/uploads/2025/05/New-Colours-2025-1.png",
+        "crop": [
+          703,
+          351,
+          851,
+          501
+        ]
+      },
+      {
+        "name": "English Chestnut",
+        "fr": "Châtaignier anglais",
+        "img": "doors/upwardor/kanata-english-chestnut.webp",
+        "hex": "#7c5039",
+        "sheet": "https://upwardor.com/wp-content/uploads/2025/05/New-Colours-2025-1.png",
+        "crop": [
+          922,
+          351,
+          1070,
+          501
+        ]
+      },
+      {
+        "name": "French Oak",
+        "fr": "Chêne français",
+        "img": "doors/upwardor/kanata-french-oak.webp",
+        "hex": "#c6a482",
+        "sheet": "https://upwardor.com/wp-content/uploads/2025/05/New-Colours-2025-1.png",
+        "crop": [
+          1142,
+          395,
+          1290,
+          505
+        ]
+      }
+    ],
+    "craft": [
+      {
+        "name": "Bright White",
+        "fr": "Blanc éclatant",
+        "img": "doors/upwardor/craft-bright-white.webp",
+        "hex": "#ffffff",
+        "sheet": "https://upwardor.com/wp-content/uploads/2025/05/New-Colours-2025.png",
+        "crop": [
+          42,
+          75,
+          190,
+          220
+        ]
+      },
+      {
+        "name": "Sandstone",
+        "fr": "Sable",
+        "img": "doors/upwardor/craft-sandstone.webp",
+        "hex": "#b3aca2",
+        "sheet": "https://upwardor.com/wp-content/uploads/2025/05/New-Colours-2025.png",
+        "crop": [
+          248,
+          75,
+          396,
+          220
+        ]
+      },
+      {
+        "name": "Walnut",
+        "fr": "Noyer",
+        "img": "doors/upwardor/craft-walnut.webp",
+        "hex": "#6a3f28",
+        "sheet": "https://upwardor.com/wp-content/uploads/2025/05/New-Colours-2025.png",
+        "crop": [
+          452,
+          75,
+          600,
+          220
+        ]
+      },
+      {
+        "name": "English Chestnut",
+        "fr": "Châtaignier anglais",
+        "img": "doors/upwardor/craft-english-chestnut.webp",
+        "hex": "#7d5139",
+        "sheet": "https://upwardor.com/wp-content/uploads/2025/05/New-Colours-2025.png",
+        "crop": [
+          656,
+          75,
+          804,
+          220
+        ]
+      },
+      {
+        "name": "Iron Ore",
+        "fr": "Minerai de fer",
+        "img": "doors/upwardor/craft-iron-ore.webp",
+        "hex": "#4e5150",
+        "sheet": "https://upwardor.com/wp-content/uploads/2025/05/New-Colours-2025.png",
+        "crop": [
+          858,
+          75,
+          1006,
+          220
+        ]
+      },
+      {
+        "name": "French Oak",
+        "fr": "Chêne français",
+        "img": "doors/upwardor/craft-french-oak.webp",
+        "hex": "#caa886",
+        "sheet": "https://upwardor.com/wp-content/uploads/2025/05/New-Colours-2025.png",
+        "crop": [
+          1058,
+          120,
+          1215,
+          225
+        ]
+      }
+    ],
+    "executive": [
+      {
+        "name": "Medium Oak",
+        "fr": "Chêne moyen",
+        "img": "doors/upwardor/exec-medium-oak.webp",
+        "hex": "#834e30",
+        "sheet": "https://upwardor.com/wp-content/uploads/2024/11/Kanata_executive_colours-09.png",
+        "crop": [
+          8,
+          8,
+          172,
+          170
+        ]
+      },
+      {
+        "name": "Mahogany",
+        "fr": "Acajou",
+        "img": "doors/upwardor/exec-mahogany.webp",
+        "hex": "#271717",
+        "sheet": "https://upwardor.com/wp-content/uploads/2024/11/Kanata_executive_colours-09.png",
+        "crop": [
+          227,
+          8,
+          391,
+          170
+        ]
+      },
+      {
+        "name": "Natural",
+        "fr": "Naturel",
+        "img": "doors/upwardor/exec-natural.webp",
+        "hex": "#b1774a",
+        "sheet": "https://upwardor.com/wp-content/uploads/2024/11/Kanata_executive_colours-09.png",
+        "crop": [
+          449,
+          8,
+          613,
+          170
+        ]
+      },
+      {
+        "name": "Slate Dark Grey",
+        "fr": "Gris ardoise foncé",
+        "img": "doors/upwardor/exec-slate-dark-grey.webp",
+        "hex": "#454543",
+        "sheet": "https://upwardor.com/wp-content/uploads/2024/11/Kanata_executive_colours-09.png",
+        "crop": [
+          669,
+          8,
+          833,
+          170
+        ]
+      },
+      {
+        "name": "Dark Walnut",
+        "fr": "Noyer foncé",
+        "img": "doors/upwardor/exec-dark-walnut.webp",
+        "hex": "#2e231d",
+        "sheet": "https://upwardor.com/wp-content/uploads/2024/11/Kanata_executive_colours-09.png",
+        "crop": [
+          892,
+          8,
+          1056,
+          170
+        ]
+      }
+    ],
+    "al": [
+      {
+        "name": "Clear Anodized Finish",
+        "fr": "Anodisé naturel",
+        "img": "doors/upwardor/al-clear-anodized-finish.webp",
+        "hex": "#ababab",
+        "sheet": "https://upwardor.com/wp-content/uploads/2024/11/AL-SWD_colours-08-1.png",
+        "crop": [
+          8,
+          8,
+          172,
+          170
+        ]
+      },
+      {
+        "name": "Bright White",
+        "fr": "Blanc éclatant",
+        "img": "doors/upwardor/al-bright-white.webp",
+        "hex": "#ffffff",
+        "sheet": "https://upwardor.com/wp-content/uploads/2024/11/AL-SWD_colours-08-1.png",
+        "crop": [
+          227,
+          8,
+          391,
+          170
+        ]
+      },
+      {
+        "name": "Black",
+        "fr": "Noir",
+        "img": "doors/upwardor/al-black.webp",
+        "hex": "#000000",
+        "sheet": "https://upwardor.com/wp-content/uploads/2024/11/AL-SWD_colours-08-1.png",
+        "crop": [
+          449,
+          8,
+          613,
+          170
+        ]
+      }
+    ]
+  },
+  "notes": "Private preview only; verify image rights before public launch. Color previews approximate and original photos unchanged."
+}

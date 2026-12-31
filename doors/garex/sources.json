@@ -1,0 +1,445 @@
+{
+  "note": "Official Garex product photos and sample images. Digital recolours are indicative; permission for public use to be verified before launch.",
+  "hero": "https://www.garex.com/cms2019/wp-content/uploads/2019/04/nh-06-1.jpg",
+  "models": [
+    {
+      "model": "Premium Select XL",
+      "page": "https://www.garex.com/en/garage-doors/premium-select-xl/",
+      "page_fr": "https://www.garex.com/fr/portes-de-garage/premium-select-xl/",
+      "image": "https://www.garex.com/cms2019/wp-content/uploads/2019/04/PremiumSelectXL-2-1.jpg",
+      "colours": [
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/blanc-white_400x200.png",
+          "name": "White"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/kaki-pebble_400x200.png",
+          "name": "Pebble"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/brun-commercial-commercial-brown_400x200.png",
+          "name": "Commercial brown"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/sablon-sable_400x200.png",
+          "name": "Sable"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/chene-fonce-dark-oak_400x200.png",
+          "name": "Dark oak"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/charbon-slate_400x200.png",
+          "name": "Slate"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/argent-silver_400x200.png",
+          "name": "Silver"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/noir-black_400x200.png",
+          "name": "Black"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2023/07/minerai-de-fer-iron-ore_400x200.png",
+          "name": "Iron Ore"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2020/04/garex_color_pallet_icon-1.jpg",
+          "name": "Personalized Colors"
+        }
+      ],
+      "file": "premium-select-xl.webp"
+    },
+    {
+      "model": "Premium",
+      "page": "https://www.garex.com/en/garage-doors/premium/",
+      "page_fr": "https://www.garex.com/fr/portes-de-garage/premium/",
+      "image": "https://www.garex.com/cms2019/wp-content/uploads/2019/04/pre-15-1.jpg",
+      "colours": [
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/blanc-white_400x200.png",
+          "name": "White"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/kaki-pebble_400x200.png",
+          "name": "Pebble"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/brun-commercial-commercial-brown_400x200.png",
+          "name": "Commercial brown"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/sablon-sable_400x200.png",
+          "name": "Sable"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/chene-fonce-dark-oak_400x200.png",
+          "name": "Dark oak"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/charbon-slate_400x200.png",
+          "name": "Slate"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/argent-silver_400x200.png",
+          "name": "Silver"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/noir-black_400x200.png",
+          "name": "Black"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2023/07/minerai-de-fer-iron-ore_400x200.png",
+          "name": "Iron Ore"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2020/04/garex_color_pallet_icon-1.jpg",
+          "name": "Personalized Colors"
+        }
+      ],
+      "file": "premium.webp"
+    },
+    {
+      "model": "Woodgrain",
+      "page": "https://www.garex.com/en/garage-doors/woodgrain/",
+      "page_fr": "https://www.garex.com/fr/portes-de-garage/grain-de-bois/",
+      "image": "https://www.garex.com/cms2019/wp-content/uploads/2019/04/Grain-de-bois_3-Thermos-1-2.jpg",
+      "colours": [
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/blanc-white_400x200.png",
+          "name": "White"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/kaki-pebble_400x200.png",
+          "name": "Pebble"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/brun-commercial-commercial-brown_400x200.png",
+          "name": "Commercial brown"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/sablon-sable_400x200.png",
+          "name": "Sable"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/chene-fonce-dark-oak_400x200.png",
+          "name": "Dark oak"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/charbon-slate_400x200.png",
+          "name": "Slate"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/argent-silver_400x200.png",
+          "name": "Silver"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/noir-black_400x200.png",
+          "name": "Black"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2020/04/garex_color_pallet_icon-1.jpg",
+          "name": "Personalized Colors"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2023/07/minerai-de-fer-iron-ore_400x200.png",
+          "name": "Iron Ore"
+        }
+      ],
+      "file": "woodgrain.webp"
+    },
+    {
+      "model": "Urban",
+      "page": "https://www.garex.com/en/garage-doors/urban/",
+      "page_fr": "https://www.garex.com/fr/portes-de-garage/urbaine/",
+      "image": "https://www.garex.com/cms2019/wp-content/uploads/2019/04/5a43c7c1ce73e788309a38a1a6bd4103cfc86320_ur-05-jpg_800x0.jpg",
+      "colours": [
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/blanc-white_400x200.png",
+          "name": "White"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/kaki-pebble_400x200.png",
+          "name": "Pebble"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/brun-commercial-commercial-brown_400x200.png",
+          "name": "Commercial brown"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/sablon-sable_400x200.png",
+          "name": "Sable"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/chene-fonce-dark-oak_400x200.png",
+          "name": "Dark oak"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/charbon-slate_400x200.png",
+          "name": "Slate"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/argent-silver_400x200.png",
+          "name": "Silver"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/noir-black_400x200.png",
+          "name": "Black"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2023/07/minerai-de-fer-iron-ore_400x200.png",
+          "name": "Iron Ore"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2020/04/garex_color_pallet_icon-1.jpg",
+          "name": "Personalized Colors"
+        }
+      ],
+      "file": "urban.webp"
+    },
+    {
+      "model": "Urban MR",
+      "page": "https://www.garex.com/en/garage-doors/urban-mr/",
+      "page_fr": "https://www.garex.com/fr/portes-de-garage/urbaine-mr/",
+      "image": "https://www.garex.com/cms2019/wp-content/uploads/2019/04/UrbaineMR.jpg",
+      "colours": [
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/blanc-white_400x200.png",
+          "name": "White"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/sablon-sable_400x200.png",
+          "name": "Sable"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/kaki-pebble_400x200.png",
+          "name": "Pebble"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/brun-commercial-commercial-brown_400x200.png",
+          "name": "Commercial brown"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/chene-fonce-dark-oak_400x200.png",
+          "name": "Dark oak"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/charbon-slate_400x200.png",
+          "name": "Slate"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/argent-silver_400x200.png",
+          "name": "Silver"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/noir-black_400x200.png",
+          "name": "Black"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2023/07/minerai-de-fer-iron-ore_400x200.png",
+          "name": "Iron Ore"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2020/04/garex_color_pallet_icon-1.jpg",
+          "name": "Personalized Colors"
+        }
+      ],
+      "file": "urban-mr.webp"
+    },
+    {
+      "model": "Shaker",
+      "page": "https://www.garex.com/en/garage-doors/garage-doors-shaker-r-16/",
+      "page_fr": "https://www.garex.com/fr/portes-de-garage/portes-de-garage-shaker-r-16/",
+      "image": "https://www.garex.com/cms2019/wp-content/uploads/2024/08/240618_val_10_shaker_court_arch-scaled.jpg",
+      "colours": [
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/blanc-white_400x200.png",
+          "name": "White"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/kaki-pebble_400x200.png",
+          "name": "Pebble"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/brun-commercial-commercial-brown_400x200.png",
+          "name": "Commercial brown"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/sablon-sable_400x200.png",
+          "name": "Sable"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/chene-fonce-dark-oak_400x200.png",
+          "name": "Dark oak"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/charbon-slate_400x200.png",
+          "name": "Slate"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/argent-silver_400x200.png",
+          "name": "Silver"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/noir-black_400x200.png",
+          "name": "Black"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2023/07/minerai-de-fer-iron-ore_400x200.png",
+          "name": "Iron Ore"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2020/04/garex_color_pallet_icon-1.jpg",
+          "name": "Personalized Colors"
+        }
+      ],
+      "file": "garage-doors-shaker-r-16.webp"
+    },
+    {
+      "model": "Vermont",
+      "page": "https://www.garex.com/en/garage-doors/vermont/",
+      "page_fr": "https://www.garex.com/fr/portes-de-garage/vermont/",
+      "image": "https://www.garex.com/cms2019/wp-content/uploads/2019/04/ver-04-2.jpg",
+      "colours": [
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/blanc-white_400x200.png",
+          "name": "White"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/sablon-sable_400x200.png",
+          "name": "Sable"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/chene-fonce-dark-oak_400x200.png",
+          "name": "Dark oak"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/kaki-pebble_400x200.png",
+          "name": "Pebble"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/brun-commercial-commercial-brown_400x200.png",
+          "name": "Commercial brown"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/charbon-slate_400x200.png",
+          "name": "Slate"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/argent-silver_400x200.png",
+          "name": "Silver"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/noir-black_400x200.png",
+          "name": "Black"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2023/07/minerai-de-fer-iron-ore_400x200.png",
+          "name": "Iron Ore"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2020/04/garex_color_pallet_icon-1.jpg",
+          "name": "Personalized Colors"
+        }
+      ],
+      "file": "vermont.webp"
+    },
+    {
+      "model": "New Hampshire",
+      "page": "https://www.garex.com/en/garage-doors/new-hampshire/",
+      "page_fr": "https://www.garex.com/fr/portes-de-garage/new-hampshire/",
+      "image": "https://www.garex.com/cms2019/wp-content/uploads/2019/04/nh-08-1.jpg",
+      "colours": [
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/blanc-white_400x200.png",
+          "name": "White"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/kaki-pebble_400x200.png",
+          "name": "Pebble"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/brun-commercial-commercial-brown_400x200.png",
+          "name": "Commercial brown"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/sablon-sable_400x200.png",
+          "name": "Sable"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/chene-fonce-dark-oak_400x200.png",
+          "name": "Dark oak"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/argent-silver_400x200.png",
+          "name": "Silver"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/charbon-slate_400x200.png",
+          "name": "Slate"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/noir-black_400x200.png",
+          "name": "Black"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2023/07/minerai-de-fer-iron-ore_400x200.png",
+          "name": "Iron Ore"
+        },
+        {
+          "url": "https://www.garex.com/cms2019/wp-content/uploads/2020/04/garex_color_pallet_icon-1.jpg",
+          "name": "Personalized Colors"
+        }
+      ],
+      "file": "new-hampshire.webp"
+    }
+  ],
+  "swatches": {
+    "White": {
+      "hex": "#e7ece8",
+      "file": "doors/garex/swatch-white.webp",
+      "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/blanc-white_400x200.png"
+    },
+    "Pebble": {
+      "hex": "#a29681",
+      "file": "doors/garex/swatch-pebble.webp",
+      "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/kaki-pebble_400x200.png"
+    },
+    "Commercial brown": {
+      "hex": "#231b0e",
+      "file": "doors/garex/swatch-commercial-brown.webp",
+      "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/brun-commercial-commercial-brown_400x200.png"
+    },
+    "Sable": {
+      "hex": "#645c50",
+      "file": "doors/garex/swatch-sable.webp",
+      "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/sablon-sable_400x200.png"
+    },
+    "Dark oak": {
+      "hex": "#4b2d19",
+      "file": "doors/garex/swatch-dark-oak.webp",
+      "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/chene-fonce-dark-oak_400x200.png"
+    },
+    "Slate": {
+      "hex": "#5b5f5b",
+      "file": "doors/garex/swatch-slate.webp",
+      "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/charbon-slate_400x200.png"
+    },
+    "Silver": {
+      "hex": "#afaeae",
+      "file": "doors/garex/swatch-silver.webp",
+      "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/argent-silver_400x200.png"
+    },
+    "Black": {
+      "hex": "#000000",
+      "file": "doors/garex/swatch-black.webp",
+      "url": "https://www.garex.com/cms2019/wp-content/uploads/2019/06/noir-black_400x200.png"
+    },
+    "Iron Ore": {
+      "hex": "#2b2f2e",
+      "file": "doors/garex/swatch-iron-ore.webp",
+      "url": "https://www.garex.com/cms2019/wp-content/uploads/2023/07/minerai-de-fer-iron-ore_400x200.png"
+    }
+  }
+}

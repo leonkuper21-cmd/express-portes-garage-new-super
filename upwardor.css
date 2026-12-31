@@ -1,0 +1,42 @@
+.upwardor-catalogue{scroll-margin-top:100px}
+.up-nav{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0 36px}
+.up-nav a{border:1px solid #d4c4af;border-radius:7px;background:#fffaf2;color:#313332;font-weight:750;padding:10px 16px;text-decoration:none}
+.up-nav a:hover,.up-nav a:focus-visible{border-color:#fa741b;color:#a54107}
+.up-family{padding:26px 0 34px;border-top:1px solid #d4c4af;scroll-margin-top:105px}
+.up-family-heading{font-size:clamp(1.6rem,3vw,2.15rem);line-height:1.2;margin:0 0 6px;color:#222}
+.up-family>p{margin:0 0 20px;color:#555}
+.up-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.up-card{min-width:0;border:1px solid #d3bca3;border-top:5px solid #ff741b;border-radius:13px;background:#fff9ef;box-shadow:0 9px 23px #36271813;overflow:hidden}
+.up-original{margin:0;position:relative;background:#eee8df;display:flex;flex-direction:column}
+.up-original img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:center 58%;display:block}
+.up-original figcaption{font-size:.76rem;color:#fff;background:#292d31;padding:6px 12px;line-height:1.3}
+.up-card-body{padding:20px;min-width:0}
+.up-title{display:flex;justify-content:space-between;gap:12px;align-items:start}
+.up-title h3{margin:0;font-size:1.5rem;color:#192123;line-height:1.15}
+.up-title>span{flex-shrink:0;background:#fff;border:1px solid #d8cab9;border-radius:5px;padding:5px 9px;font-weight:750;font-size:.86rem;color:#4b3a2d}
+.up-detail{margin:7px 0 15px;color:#5b5a55;line-height:1.4}
+.up-visual{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:14px;align-items:center;border:1px solid #e6daca;background:white;border-radius:8px;padding:12px;margin-bottom:13px}
+.up-visual figure{margin:0;display:grid;place-items:center;background:#ecebe8;border-radius:4px;overflow:hidden;min-width:0;min-height:130px;height:auto;aspect-ratio:1.23}
+.up-visual .up-pattern,.up-visual .up-canvas{display:block;width:100%;height:100%;object-fit:contain}
+.up-visual [hidden]{display:none!important}
+.up-selected{display:flex;flex-direction:column;gap:6px;align-items:flex-start;min-width:0}
+.up-selected small{font-size:.74rem;color:#656565;line-height:1.25}
+.up-selected strong{font-size:1.05rem;line-height:1.15;overflow-wrap:anywhere;color:#252321}
+.up-selected img{width:100%;max-width:145px;height:42px;object-fit:cover;border:1px solid #b6b0a4;border-radius:4px}
+.up-swatches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.up-swatch{display:flex;align-items:center;justify-content:flex-start;gap:6px;min-height:42px;padding:6px;background:white;border:1px solid #d8cbbd;color:#252321;border-radius:6px;font-size:.82rem;line-height:1.15;font-weight:700;text-align:left;cursor:pointer}
+.up-swatch span{width:23px;height:23px;flex:none;background-position:center;background-size:cover;border:1px solid #b5b0a8;border-radius:3px}
+.up-swatch[aria-pressed=true]{outline:2px solid #e26615;outline-offset:-2px;background:#fff2e5}
+.up-swatch:hover{border-color:#e26615}
+.up-note{font-size:.83rem;margin:12px 0 0;line-height:1.45;color:#66615b}
+.up-design-label{display:block;font-size:.85rem;font-weight:700;margin:14px 0 10px;color:#332d26}
+.up-design{width:100%;font:inherit;margin-top:5px;color:#292929;padding:11px;border:1px solid #d3c9bc;border-radius:6px;background:#fff}
+#up-executive .up-grid,#up-al .up-grid{grid-template-columns:1fr}
+#up-executive .up-card,#up-al .up-card{display:grid;grid-template-columns:1fr 1fr}
+#up-executive .up-original img,#up-al .up-original img{height:100%;aspect-ratio:auto;object-fit:cover;min-height:300px}
+#up-executive .up-original figcaption,#up-al .up-original figcaption{position:absolute;bottom:0;left:0;right:0}
+@media(max-width:850px){.up-swatches{grid-template-columns:repeat(2,minmax(0,1fr))}.up-card-body{padding:15px}}
+@media(max-width:640px){.up-grid,#up-executive .up-grid,#up-al .up-grid{grid-template-columns:1fr}.up-card{display:block!important}.up-original img,#up-executive .up-original img,#up-al .up-original img{aspect-ratio:16/10;height:auto;min-height:0}.up-swatches{grid-template-columns:repeat(2,minmax(0,1fr))}.up-card-body{padding:16px}.up-visual{gap:10px}.up-nav a{padding:10px 12px}.up-swatch{min-height:44px}}
+/* Fit each original panel diagram without clipping the bottom section. */
+.up-visual figure{display:flex;align-items:center;justify-content:center;aspect-ratio:1.16;height:auto;min-height:0;position:relative}
+.up-visual .up-pattern,.up-visual .up-canvas{position:absolute;inset:0;max-width:100%;max-height:100%;width:100%;height:100%;object-fit:contain}

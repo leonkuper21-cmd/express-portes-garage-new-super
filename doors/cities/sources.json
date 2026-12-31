@@ -1,0 +1,156 @@
+{
+  "chateauguay": {
+    "manufacturer": "Garaga",
+    "description": "Standard+ Plank design, 10' x 8', Carbon Oak HD Wood Tone",
+    "source_page": "https://www.garaga.com/ca/digital-asset-library/standard-plus",
+    "original_image": "https://cmsgaraga.garaga.com/Galerie%20d%27images%20HI-REZ/Standard/StandardPlus_Plank_PBRA0644_300dpi.jpg",
+    "note": "Original manufacturer gallery image used for private preview; not an Express project. Confirm commercial-use rights before public launch."
+  },
+  "mercier": {
+    "manufacturer": "Garaga",
+    "description": "Standard+ Plank design, 12' x 7', Cedar HD Wood Tone",
+    "source_page": "https://www.garaga.com/ca/digital-asset-library/standard-plus",
+    "original_image": "https://cmsgaraga.garaga.com/Galerie%20d%27images%20HI-REZ/Standard/StandardPlus_Plank_PBRA0674_300dpi.jpg",
+    "note": "Original manufacturer gallery image used for private preview; no claim as Express project. Confirm commercial-use rights before public launch."
+  },
+  "lery": {
+    "manufacturer": "Garex",
+    "description": "Panoramique / Noir / 3 verres ",
+    "source_page": "https://www.garex.com/fr/galerie-residentielles/",
+    "original_image": "https://www.garex.com/cms2019/wp-content/uploads/2019/05/panoramique_noir_3_verres_close-1200x800.jpg",
+    "note": "Original manufacturer gallery image used for private preview; not an Express project. Confirm commercial-use rights before public launch."
+  },
+  "beauharnois": {
+    "manufacturer": "Garaga",
+    "description": "Vantage Shaker-Slat Four, 9' x 8', White, windows with Richmond Arch Long Inserts",
+    "source_page": "https://www.garaga.com/ca/digital-asset-library/vantage",
+    "original_image": "https://cmsgaraga.garaga.com/Galerie%20d%27images%20HI-REZ/Vantage/Vantage_Shaker-SlatFour_PBRA0548MID_300dpi.jpg",
+    "note": "Original manufacturer gallery image used for private preview; not an Express project. Confirm commercial-use rights before public launch."
+  },
+  "saint-constant": {
+    "manufacturer": "Garaga",
+    "description": "Vantage Classic Long, 9' x 8, White, windows with Stockton Long Inserts",
+    "source_page": "https://www.garaga.com/ca/digital-asset-library/vantage",
+    "original_image": "https://cmsgaraga.garaga.com/Galerie%20d%27images%20HI-REZ/Vantage/Vantage_ClassicLong_PBRA0565MID_300dpi.jpg",
+    "note": "Original manufacturer gallery image used for private preview; not an Express project. Confirm commercial-use rights before public launch."
+  },
+  "sainte-catherine": {
+    "manufacturer": "Garaga",
+    "description": "Standard+ Plank design, 10' x 7', Carbon Oak HD Wood Tone door. Novatech's Vog entry door.",
+    "source_page": "https://www.garaga.com/ca/digital-asset-library/standard-plus",
+    "original_image": "https://cmsgaraga.garaga.com/Galerie%20d%27images%20HI-REZ/Standard/StandardPlus_Plank_PBRA0624_300dpi.jpg",
+    "note": "Original manufacturer gallery image used for private preview; not an Express project. Confirm commercial-use rights before public launch."
+  },
+  "candiac": {
+    "manufacturer": "Garaga",
+    "description": "California, 12' x 8' , Black aluminum frame, White Sandblasted glass",
+    "source_page": "https://www.garaga.com/ca/digital-asset-library/california",
+    "original_image": "https://cmsgaraga.garaga.com/Galerie%20d%27images%20HI-REZ/California/California_PBRA0651_72dpi.jpg",
+    "note": "Original manufacturer gallery image used for private preview; no claim as Express project. Confirm commercial-use rights before public launch."
+  },
+  "brossard": {
+    "manufacturer": "Garaga",
+    "description": "California, 9' x 7'6'' and 12' x 7'6'', Black aluminum frame, White Sandblasted glass",
+    "source_page": "https://www.garaga.com/ca/digital-asset-library/california",
+    "original_image": "https://cmsgaraga.garaga.com/Galerie%20d%27images%20HI-REZ/California/California_Nature%2BZen_PBRA0566_300dpi.jpg",
+    "note": "Original manufacturer gallery image used for private preview; no claim as Express project. Confirm commercial-use rights before public launch."
+  },
+  "longueuil": {
+    "manufacturer": "Garaga",
+    "description": "Cambridge CL, 16' x 8', Black door and overlays, Panoramic windows with Clear glass",
+    "source_page": "https://www.garaga.com/ca/digital-asset-library/cambridge",
+    "original_image": "https://cmsgaraga.garaga.com/Galerie%20d%27images%20HI-REZ/Cambridge/CambridgeCL_PBRA0597_72dpi.jpg",
+    "note": "Original manufacturer gallery image used for private preview; no claim as Express project. Confirm commercial-use rights before public launch."
+  },
+  "boucherville": {
+    "manufacturer": "Garaga",
+    "description": "Eastman E-12, 9' x 8', Chocolate Walnut doors and overlays, Clear windows",
+    "source_page": "https://www.garaga.com/ca/digital-asset-library/eastman",
+    "original_image": "https://cmsgaraga.garaga.com/Galerie%20d%27images%20HI-REZ/Eastman/EastmanE-12_PBRA0608_72dpi.jpg",
+    "note": "Original manufacturer gallery image used for private preview; no claim as Express project. Confirm commercial-use rights before public launch."
+  },
+  "delson": {
+    "manufacturer": "Garaga",
+    "description": "Cambridge CM, 9' x 7', Claystone door and overlays, 4 lite Panoramic windows with Clear glass",
+    "source_page": "https://www.garaga.com/ca/digital-asset-library/cambridge",
+    "original_image": "https://cmsgaraga.garaga.com/Galerie%20d%27images%20HI-REZ/Cambridge/CambridgeCM_PBRA0594_300dpi.jpg",
+    "note": "Original manufacturer gallery image used for private preview; not an Express project. Confirm commercial-use rights before public launch."
+  },
+  "greenfield-park": {
+    "manufacturer": "Garaga",
+    "description": "Regal Classic Short , 9 x 7, White",
+    "source_page": "https://www.garaga.com/ca/digital-asset-library/regal",
+    "original_image": "https://cmsgaraga.garaga.com/Galerie%20d%27images%20HI-REZ/Regal/Regal-Classic-Short-PBRF0084MID-72dpi.jpg",
+    "note": "Original manufacturer gallery image used for private preview; no claim as Express project. Confirm commercial-use rights before public launch."
+  },
+  "la-prairie": {
+    "manufacturer": "Garaga",
+    "description": "Regal Classic Short , 8 x 7, Green",
+    "source_page": "https://www.garaga.com/ca/digital-asset-library/regal",
+    "original_image": "https://cmsgaraga.garaga.com/Galerie%20d%27images%20HI-REZ/Regal/Regal_ClassicShort_PBRA0643MID_300dpi.jpg",
+    "note": "Original manufacturer gallery image used for private preview; no claim as Express project. Confirm commercial-use rights before public launch."
+  },
+  "saint-bruno": {
+    "manufacturer": "Garaga",
+    "description": "Moderno Multi, 16' x 9', Natural Oak HD Wood Tone door, window layout: Right-side Harmony, Slim windows with Tinted glass. Novatech's Uno entry door.",
+    "source_page": "https://www.garaga.com/ca/digital-asset-library/standard-plus",
+    "original_image": "https://cmsgaraga.garaga.com/Galerie%20d%27images%20HI-REZ/Standard/StandardPlus_ModernoMulti_PBRA0626_300dpi.jpg",
+    "note": "Original manufacturer gallery image used for private preview; no claim as Express project. Confirm commercial-use rights before public launch."
+  },
+  "saint-hubert": {
+    "manufacturer": "Garaga",
+    "description": "Princeton P-31, 12’ x 8', Black door and overlays, Panoramic windows with White Sanblasted glass",
+    "source_page": "https://www.garaga.com/ca/digital-asset-library/princeton",
+    "original_image": "https://cmsgaraga.garaga.com/Galerie%20d%27images%20HI-REZ/Princeton/PrincetonP-31_PBRA0564_300dpi.jpg",
+    "note": "Original manufacturer gallery image used for private preview; not an Express project. Confirm commercial-use rights before public launch."
+  },
+  "saint-isidore": {
+    "manufacturer": "Garaga",
+    "description": "Acadia 138, Classic CC, 16' x 8', Ice White",
+    "source_page": "https://www.garaga.com/ca/digital-asset-library/acadia-138",
+    "original_image": "https://cmsgaraga.garaga.com/Galerie%20d%27images%20HI-REZ/Acadia/Acadia_CC_PBRA0482_72dpi.jpg",
+    "note": "Original manufacturer gallery image used for private preview; no claim as Express project. Confirm commercial-use rights before public launch."
+  },
+  "saint-lambert": {
+    "manufacturer": "Garaga",
+    "description": "Princeton P-23, 10’ x 8', Black door and overlays, Panoramic windows with White Sandblasted glass",
+    "source_page": "https://www.garaga.com/ca/digital-asset-library/princeton",
+    "original_image": "https://cmsgaraga.garaga.com/Galerie%20d%27images%20HI-REZ/Princeton/Princeton_PBRA0595_300dpi.jpg",
+    "note": "Original manufacturer gallery image used for private preview; not an Express project. Confirm commercial-use rights before public launch."
+  },
+  "saint-mathieu": {
+    "manufacturer": "Garaga",
+    "description": "Regal Classic Long, 16' x 8' and 8' x 8', Brown, windows with Stockton and Double Stockton Arch Inserts",
+    "source_page": "https://www.garaga.com/ca/digital-asset-library/regal",
+    "original_image": "https://cmsgaraga.garaga.com/Galerie%20d%27images%20HI-REZ/Regal/classic-long-pbra0614mid-300dpi.jpg",
+    "note": "Original manufacturer gallery image used for private preview; not an Express project. Confirm commercial-use rights before public launch."
+  },
+  "saint-philippe": {
+    "manufacturer": "Garaga",
+    "description": "Vantage Shaker-Flat Short, 9' x 8', White, windows with Stockton Short Inserts",
+    "source_page": "https://www.garaga.com/ca/digital-asset-library/vantage",
+    "original_image": "https://cmsgaraga.garaga.com/Galerie%20d%27images%20HI-REZ/Vantage/Vantage_ShakerFlatShort_PBRA0458MID_72dpi.jpg",
+    "note": "Original manufacturer gallery image used for private preview; no claim as Express project. Confirm commercial-use rights before public launch."
+  },
+  "saint-remi": {
+    "manufacturer": "Garaga",
+    "description": "Plank, 9 x 7, Sahara with Stockton inserts, Clear windows, Soho entrydoor from Novatech",
+    "source_page": "https://www.garaga.com/ca/digital-asset-library/vantage",
+    "original_image": "https://cmsgaraga.garaga.com/Galerie%20d%27images%20HI-REZ/Vantage/Vantage_PBRA0648MID_300dpi.webp",
+    "note": "Original manufacturer gallery image used for private preview; not an Express project. Confirm commercial-use rights before public launch."
+  },
+  "saint-urbain-premier": {
+    "manufacturer": "Garaga",
+    "description": "Eastman E-22, 10' x 8', Moka Brown door and Ice White overlays, 4 vertical lite Panoramic windows",
+    "source_page": "https://www.garaga.com/ca/digital-asset-library/eastman",
+    "original_image": "https://cmsgaraga.garaga.com/Galerie%20d%27images%20HI-REZ/Eastman/Eastman-E-22_PBRA0101_300dpi.jpg",
+    "note": "Original manufacturer gallery image used for private preview; not an Express project. Confirm commercial-use rights before public launch."
+  },
+  "sainte-martine": {
+    "manufacturer": "Garaga",
+    "description": "Cambridge CL, 15' x 7', Chocolate Walnut Faux Wood door and overlays",
+    "source_page": "https://www.garaga.com/ca/digital-asset-library/cambridge",
+    "original_image": "http://cmsgaraga.garaga.com/Galerie%20d%27images%20HI-REZ/Cambridge/CambridgeCL_PBRA0414_72dpi.jpg",
+    "note": "Original manufacturer gallery image used for private preview; no claim as Express project. Confirm commercial-use rights before public launch."
+  }
+}
